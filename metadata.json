@@ -1,0 +1,6 @@
+{
+  "name": "MotoHub",
+  "description": "Premium motorcycle dealership showroom with responsive catalog, financing estimator, and live concierge booking assistant powered by your n8n webhook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
